@@ -2,7 +2,7 @@
 
 A C-based application that manages university courses and their prerequisite relationships using binary trees and linked lists. The system allows users to load course data, display course information, validate prerequisites, and determine course eligibility based on completed courses.
 
-This project was developed as part of a university Data Structures course to demonstrate the practical application of fundamental data structures and algorithms.
+This project was collaboratively developed by team of students (me & my team) as part of a university Data Structures course. It demonstrates the practical application of binary trees, linked lists, file handling, and modular programming in C while emphasizing teamwork and software development practices.
 
 ---
 
